@@ -38,3 +38,12 @@
 |body  |text   |not null   |
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
+
+## Followers
+|column name   |data type   |details   |
+|---|---|---|
+|id   |integer   |not null, primary key   |
+|follower_id  |integer  |not null, indexed, foreign key   |
+|followee_id   |integer   |not null, indexed, foreign key   |
+|created_at   |datetime   |not null   |
+|updated_at   |datetime   |not null   |
