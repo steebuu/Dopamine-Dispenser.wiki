@@ -25,7 +25,7 @@
 |---|---|---|
 |id   |integer   |not null, primary key   |
 |image_id   |integer  |not null, indexed, foreign key   |
-|user_id   |integer   |not null, indexed, foreign key   |
+|liker_id   |integer   |not null, indexed, foreign key   |
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
 
@@ -34,7 +34,7 @@
 |---|---|---|
 |id   |integer   |not null, primary key   |
 |image_id   |integer  |not null, indexed, foreign key   |
-|user_id   |integer   |not null, indexed, foreign key   |
+|commenter_id   |integer   |not null, indexed, foreign key   |
 |body  |text   |not null   |
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
