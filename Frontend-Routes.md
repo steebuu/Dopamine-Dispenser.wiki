@@ -30,4 +30,4 @@
 * `/images/:imageId`
   * `ImageShow`
   * `CommentIndex`
-  * `CommentIndexItem`
+    * `CommentIndexItem`
