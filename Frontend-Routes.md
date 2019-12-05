@@ -14,15 +14,19 @@
 
 * `/`
   * `SessionForm`
+
 * `/feed`
   * `ImageIndex`
     * `ImageIndexItem`
+
 * `/users/:userID`
   * `ProfileComponent`
   * `ImageIndex`
     * `ImageIndexItem`
+
 * `/images/new`
   * `ImageForm`
+
 * `/images/:imageId`
   * `ImageShow`
   * `CommentIndex`
