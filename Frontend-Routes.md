@@ -7,7 +7,7 @@
     * `Navbars`
       * `Top Nav Bar`
       * `Mid Nav Bar`
-    * `Main Component` (note: What is this supposed to represent? All the components that are not in `Navbars`/`Footer`?)
+    * `Main Component`
     * `Footer` 
 
 ## Routes
@@ -15,6 +15,12 @@
 * `/`
   * `SessionForm`
 
+* `/signup`
+  * `SignupForm`
+
+* `/login`
+  * `LoginForm`
+  
 * `/feed`
   * `ImageIndex`
     * `ImageIndexItem`
