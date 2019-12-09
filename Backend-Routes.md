@@ -18,6 +18,20 @@ POST /api/session - logs in
 
 DELETE /api/session - logs out
 ```
+
+### Posts
+```ruby
+GET /api/posts - returns posts filtered by data/params
+
+GET /api/posts/:id - returns post at id
+
+POST /api/posts - making an post
+
+DELETE /api/post/:id - edits post at id
+
+DELETE /api/posts/:id - deletes post at id
+```
+
 ### Images 
 ```ruby
 GET /api/images - returns images filtered by data/params
@@ -26,31 +40,33 @@ GET /api/images/:id - returns image at id
 
 POST /api/images - posting an image
 
+UPDATE /api/images/:id - edits an image
+
 DELETE /api/images/:id - deletes image at id
 ```
 ### Comments
 ```ruby
-GET /api/images/:id/caption - returns caption of image at id
+GET /api/images/:images_id/comment - returns comment of image at id
 
-POST /api/images/:id/caption - posts a comment on image
+POST /api/images/:images_id/comment - posts a comment on image
 
-PATCH /api/images/:id/caption - edits caption 
+PATCH /api/images/:images_id/comment - edits comment 
 
-DELETE /api/images/:id/caption - removes caption 
+DELETE /api/images/:images_id/comment - removes comment 
 ```
 ### Likes
 ```ruby
-GET /api/images/:id/likes - returns number of likes for an image
+GET /api/images/:images_id/likes - returns number of likes for an image
 
-POST /api/images/:id/likes - likes an image
+POST /api/images/:images_id/likes - likes an image
 
-DELETE /api/images/:id/likes - unlikes an image
+DELETE /api/images/:images_id/likes - unlikes an image
 ```
 ### Followers
 ```ruby
-GET /api/users/:id/followers - returns number of followers for a given user
+GET /api/users/:users_id/followers - returns number of followers for a given user
 
-POST /api/users/:id/followers - follows a user
+POST /api/users/:users_id/followers - follows a user
 
-DELETE /api/users/:id/followers - unfollows a user 
+DELETE /api/users/:users_id/followers - unfollows a user 
 ```
